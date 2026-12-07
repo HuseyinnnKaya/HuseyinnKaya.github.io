@@ -5,5 +5,5 @@ theme: minima
 header_pages:
   - about.md
   - cookies.md
-  - presentation.md
+  - topic.md
   - blog.md
