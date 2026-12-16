@@ -20,7 +20,7 @@ In today's digital ecosystem, personal data privacy encompasses sensitive user i
 ## Presentation Slides
 Per the course guidelines, the official presentation slides will be available for download prior to the talk:
 
-<a href="../assets/presentation_slides.pdf" class="download-btn" target="_blank">📥 Download Presentation PDF</a>
+<a href="/assets/presentation_slides.pdf" class="download-btn" target="_blank">📥 Download Presentation PDF</a>
 
 ---
 
